@@ -114,7 +114,7 @@ export default function GrantRoleForm() {
         )}
         {error && (
           <div className="text-xs text-red-400 mt-2">
-            Error: {error.shortMessage || error.message}
+            Error: {error.message}
           </div>
         )}
       </div>

@@ -97,7 +97,7 @@ export default function RevokeRoleForm() {
 
         {/* Error/Hash */}
         {hash && <div className="text-xs text-gray-500 truncate">Tx: {hash}</div>}
-        {error && <div className="text-xs text-red-400">Error: {error.shortMessage}</div>}
+        {error && <div className="text-xs text-red-400">Error: {error.message}</div>}
       </div>
     </div>
   );

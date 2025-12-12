@@ -3,7 +3,7 @@ import { sepolia } from 'wagmi/chains';
 
 export const config = getDefaultConfig({
   appName: 'FlowPay App',
-  projectId: 'YOUR_WALLETCONNECT_PROJECT_ID', // Lấy miễn phí tại cloud.walletconnect.com (hoặc để string bất kỳ nếu chạy localhost)
+  projectId: process.env.YOUR_WALLETCONNECT_PROJECT_ID || 'YOUR_WALLETCONNECT_PROJECT_ID', 
   chains: [sepolia],
   ssr: true, // Server Side Rendering
 });

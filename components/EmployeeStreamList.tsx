@@ -2,7 +2,7 @@
 import { useState } from 'react';
 import { useAccount } from 'wagmi';
 import StreamCard from './common/StreamCard';
-import { useUserStreams } from '@/hooks/useUserStream';
+import { StreamMeta, useUserStreams } from '@/hooks/useUserStream';
 
 // Định nghĩa các tab filter
 const FILTERS = [

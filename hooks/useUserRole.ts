@@ -20,19 +20,19 @@ export function useUserRole() {
         address: FLOWPAY_ADDRESS,
         abi: FLOWPAY_ABI,
         functionName: "hasRole",
-        args: [ADMIN_ROLE, address],
+        args: [ADMIN_ROLE, address || toHex(0n)],
       },
       {
         address: FLOWPAY_ADDRESS,
         abi: FLOWPAY_ABI,
         functionName: "hasRole",
-        args: [CREATOR_ROLE, address],
+        args: [CREATOR_ROLE, address || toHex(0n)],
       },
       {
         address: FLOWPAY_ADDRESS,
         abi: FLOWPAY_ABI,
         functionName: "hasRole",
-        args: [AUDITOR_ROLE, address],
+        args: [AUDITOR_ROLE, address || toHex(0n)],
       },
     ],
     query: {
